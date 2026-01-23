@@ -1,5 +1,3 @@
-# Cisco API Setup
-
 This plugin requires Cisco Support API credentials to fetch product information, EoX dates, bugs, and security advisories.
 
 ## Getting API Credentials
