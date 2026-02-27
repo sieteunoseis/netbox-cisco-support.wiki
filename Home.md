@@ -1,5 +1,3 @@
-# NetBox Cisco Support Plugin
-
 Welcome to the NetBox Cisco Support Plugin documentation!
 
 This plugin displays [Cisco Support](https://developer.cisco.com/docs/support-apis/) information directly in [NetBox](https://netbox.dev/) Device detail pages, including product details, End-of-Life dates, security advisories, bugs, and software recommendations.
