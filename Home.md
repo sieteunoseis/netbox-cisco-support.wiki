@@ -7,6 +7,7 @@ This plugin displays [Cisco Support](https://developer.cisco.com/docs/support-ap
 - [Installation](Installation)
 - [Configuration](Configuration)
 - [Cisco API Setup](Cisco-API-Setup)
+- [Permissions](Permissions)
 - [Troubleshooting](Troubleshooting)
 - [Changelog](https://github.com/sieteunoseis/netbox-cisco-support/blob/main/CHANGELOG.md)
 
